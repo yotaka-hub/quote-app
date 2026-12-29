@@ -52,6 +52,12 @@ footer {
   font-size: 1.4rem;
   margin: 20px 0;
 }
+#quote-category {
+  font-size: 1rem;
+  color: #555555;
+  font-style: italic;
+  font-weight: 800;
+}
 
 .button-group {
   display: flex;
@@ -85,7 +91,7 @@ button:focus {
   width: 50px;
   height: 50px;
   padding: 0;
-  border-radius: 50%;
+  border-radius: 70%;
   background-color: #94a3b8;
   display: flex;
   justify-content: center;
@@ -122,4 +128,29 @@ button:focus {
   background-color: #2a2a3d;
 }
 
-/* Keeps the gold border in both modes */
+/*responsive design for mobile devices*/
+@media (max-width: 480px) {
+  header {
+    padding: 16px;
+    gap: 12px;
+  }
+  h1 {
+    font-size: 1.25rem;
+  }
+  #theme-btn {
+    flex-shrink: 0;
+  }
+  main {
+    padding: 16px;
+  }
+  .quote-card {
+    padding: 20px;
+  }
+  #quote-text {
+    font-size: 1.15rem;
+  }
+  .button-group {
+    flex-direction: column;
+   
+  }
+}
